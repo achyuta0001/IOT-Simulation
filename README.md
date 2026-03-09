@@ -3,8 +3,12 @@
 A React-based simulation dashboard
 
 ## 🚀 Quick Start
-  npm install
-  npm run dev
+  ## Setup
+
+```bash
+npm install
+npm run dev
+```
   → http://localhost:5173
 
 ## 📦 Build for Production
